@@ -1,8 +1,8 @@
 # A Survey of Looped Transformers
 
-[![Paper](https://img.shields.io/badge/Paper-DOI-B31B1B?style=flat&logo=doi&logoColor=white)](https://doi.org/10.6084/m9.figshare.35397742) [![PDF](https://img.shields.io/badge/PDF-Direct_Mirror-111111?style=flat)](https://hoyant-su.github.io/Looped-Transformers/A_Survey_of_Looped_Transformers.pdf) [![GitHub](https://img.shields.io/badge/GitHub-Papers_%26_Code-181717?style=flat&logo=github&logoColor=white)](#papers) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-FFD21E?style=flat&logo=huggingface&logoColor=FFD21E)](#open-source-models) [![Project Page](https://img.shields.io/badge/Project-Page-0969DA?style=flat&logo=googlechrome&logoColor=white)](https://hoyant-su.github.io/Looped-Transformers/) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey?style=flat)](LICENSE)
+[![HAL](https://img.shields.io/badge/HAL-hal--05922742-1F4E79?style=flat)](https://hal.science/hal-05922742) [![PDF](https://img.shields.io/badge/PDF-Direct_Mirror-111111?style=flat)](https://hoyant-su.github.io/Looped-Transformers/A_Survey_of_Looped_Transformers.pdf) [![Paper](https://img.shields.io/badge/Paper-DOI-B31B1B?style=flat&logo=doi&logoColor=white)](https://doi.org/10.6084/m9.figshare.35397742) [![GitHub](https://img.shields.io/badge/GitHub-Papers_%26_Code-181717?style=flat&logo=github&logoColor=white)](#papers) [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-FFD21E?style=flat&logo=huggingface&logoColor=FFD21E)](#open-source-models) [![Project Page](https://img.shields.io/badge/Project-Page-0969DA?style=flat&logo=googlechrome&logoColor=white)](https://hoyant-su.github.io/Looped-Transformers/) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey?style=flat)](LICENSE)
 
-Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers* ([Preprint DOI](https://doi.org/10.6084/m9.figshare.35397742) · [Direct PDF](https://hoyant-su.github.io/Looped-Transformers/A_Survey_of_Looped_Transformers.pdf) · [Paper Landing Page](https://hoyant-su.github.io/Looped-Transformers/paper.html)).
+Papers, code, and Hugging Face checkpoints for *A Survey of Looped Transformers* ([HAL Preprint `hal-05922742`](https://hal.science/hal-05922742) · [Direct PDF](https://hoyant-su.github.io/Looped-Transformers/A_Survey_of_Looped_Transformers.pdf) · [DOI](https://doi.org/10.6084/m9.figshare.35397742) · [HF Space](https://huggingface.co/spaces/Hoyant-Su/Looped-Transformers-Explorer)).
 
 ## News
 
@@ -852,11 +852,11 @@ If you find this survey helpful, please cite:
 
 ```bibtex
 @misc{su2026looped,
-  title     = {A Survey of Looped Transformers},
-  author    = {Su, Haoyang},
-  year      = {2026},
-  publisher = {Figshare},
-  doi       = {10.6084/m9.figshare.35397742},
-  url       = {https://doi.org/10.6084/m9.figshare.35397742}
+  title        = {A Survey of Looped Transformers},
+  author       = {Su, Haoyang},
+  year         = {2026},
+  howpublished = {HAL preprint hal-05922742},
+  doi          = {10.6084/m9.figshare.35397742},
+  url          = {https://hal.science/hal-05922742}
 }
 ```

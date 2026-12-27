@@ -4,9 +4,16 @@ title: "A Survey of Looped Transformers"
 authors:
   - family-names: "Su"
     given-names: "Haoyang"
+    orcid: "https://orcid.org/0000-0003-3378-1440"
 year: 2026
 type: article
+identifiers:
+  - type: url
+    value: "https://hal.science/hal-05922742"
+    description: "HAL preprint hal-05922742"
+  - type: doi
+    value: "10.6084/m9.figshare.35397742"
 doi: "10.6084/m9.figshare.35397742"
-url: "https://figshare.com/articles/preprint/A_Survey_of_Looped_Transformers/35397742"
+url: "https://hal.science/hal-05922742"
 repository-code: "https://github.com/Hoyant-Su/Looped-Transformers"
 license: CC-BY-4.0
