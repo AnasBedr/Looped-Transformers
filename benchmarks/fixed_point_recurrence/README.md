@@ -183,3 +183,18 @@ benchmarks/fixed_point_recurrence/
 └── tests/
     └── test_benchmark.py          # 12 unit tests covering algebra, controls, Jacobian probe & catalog check
 ```
+
+## Citation
+
+If you use this benchmark or survey in your research, please cite:
+
+```bibtex
+@misc{su2026looped,
+  title        = {A Survey of Looped Transformers},
+  author       = {Su, Haoyang},
+  year         = {2026},
+  howpublished = {HAL preprint hal-05922742},
+  doi          = {10.6084/m9.figshare.35397742},
+  url          = {https://hal.science/hal-05922742}
+}
+```
